@@ -1,0 +1,5 @@
+{
+  "name": "VibePaper",
+  "description": "A mobile-first phone wallpaper generator that uses AI to create stunning visuals based on your desired vibe. Features high-resolution generation up to 4K and intelligent remixing.",
+  "requestFramePermissions": []
+}
