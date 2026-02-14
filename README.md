@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌌 VibePaper
 
-# Run and deploy your AI Studio app
+VibePaper is a premium, mobile-first web application designed to generate high-fidelity phone wallpapers using generative AI. By combining the power of **Gemini 3 Pro Image** with a sleek, immersive user interface, VibePaper allows users to transform abstract vibes into stunning 4K visuals.
 
-This contains everything you need to run your app locally.
+![VibePaper Banner](./screenshot.svg)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1GoklxBNG9RlWUDG5uafzXJ8b7UxkGd_U
+## ✨ Features
 
-## Run Locally
+- **Vibe-to-Visual**: Describe a mood, lighting, or style (e.g., *"Neon-drenched rainy Tokyo streets, cinematic lighting"*) and watch it come to life.
+- **High Resolution**: Support for **1K, 2K, and 4K** exports to ensure your wallpaper looks crisp on any device.
+- **Mobile Optimized**: Native-feeling aspect ratios (9:16, 2:3) designed specifically for smartphone screens.
+- **Smart Remixing**: Use an existing generation as a style reference to iterate on a specific aesthetic.
+- **Immersive Vault**: A beautiful, minimalist gallery to view and manage your generated collection.
 
-**Prerequisites:**  Node.js
+## 🚀 Tech Stack
 
+- **Framework**: React 19 (Functional Components & Hooks)
+- **Styling**: Tailwind CSS
+- **AI Engine**: Google Gemini API (@google/genai)
+- **Models**: `gemini-3-pro-image-preview` for state-of-the-art image synthesis.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Configuration
+
+The application requires a Google Gemini API Key. 
+
+- **In Development/Production**: Set the `API_KEY` environment variable.
+- **In AI Studio Preview**: The app integrates with the `window.aistudio` bridge to allow secure key selection.
+
+```json
+{
+  "API_KEY": "your_key_here"
+}
+```
+
+## 🎨 Design Philosophy
+
+VibePaper utilizes a "Glassmorphism" aesthetic with a deep `#050505` obsidian base. The UI is designed to get out of the way, making the user's generated art the primary focus.
+
+---
+*Generated with VibePaper AI Engine*
